@@ -18,6 +18,10 @@
 
 [![Very fast SPI-to-parallel interface for Netduino ](https://highfieldtales.files.wordpress.com/2011/12/dsc_4084.jpg?w=300&h=200)](https://highfieldtales.wordpress.com/2011/12/04/very-fast-spi-to-parallel-interface-for-netduino/ "Very fast SPI-to-parallel interface for Netduino " target="_blank") 
 
+## Netduino + FT800 Eve = MicroWPF  
+
+[![Netduino + FT800 Eve = MicroWPF](https://i1.wp.com/www.ftdichip.com/Images/EVE/PReve.jpg)](https://highfieldtales.wordpress.com/2014/02/16/netduino-ft800-eve-microwpf/ "Netduino + FT800 Eve = MicroWPF" target="_blank") 
+
 ## More...
 * [A playable Invaders-like game with a Netduino Plus 2 ](https://highfieldtales.wordpress.com/2013/02/17/a-playable-invaders-like-game-with-a-netduino-plus-2/)
 * [Animation with the GDI library for Netduino.](http://www.tinyclr.it/animation-with-the-gdi-library-for-netduino.aspx)
